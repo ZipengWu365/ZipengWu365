@@ -60,6 +60,7 @@ PAA, SAX, and SAA-SAX are representative literature methods for the symbolic/com
 
 | Project | Research role | Output |
 |---|---|---|
+| [ZipTime (Zip-5M-v0.1)](https://github.com/ZipengWu365/ZipTime) | Compact 5.2M-parameter zero-shot probabilistic time series foundation model with 100% pure-synthetic pretraining (zero real training data). | Live benchmark verification across Chronos II, GIFT-Eval, fev-bench, CREF, TS-Arena, EPF, and Energy-Arena; [project page](https://zipengwu.me/ziptime/) |
 | [TOMC Memory](https://github.com/ZipengWu365/TOMC) | Symbolic representation and context compression for conversational histories, with explicit task memory for AI assistants. | CPU context preparation via Python API and MCP; plugin downloads and installation guides in the official repository. |
 | [TSDecompose-Benchmark](https://github.com/ZipengWu365/TSDecompose-Benchmark) | Standalone time-series decomposition evaluated as component recovery; ICML 2026 paper-core results and separately labelled extension tracks. | Benchmark source and paper tables; [dataset](https://huggingface.co/datasets/Zipeng365/TSDecompose-Benchmark) / [interactive leaderboard](https://huggingface.co/spaces/Zipeng365/TSDecompose-Benchmark-Leaderboard) |
 | [DeTime](https://github.com/systems-mechanobiology/DeTime) | Time-series decomposition as representation extraction for trend, oscillatory/periodic structure, residuals, and method-specific components. | Python/CLI library; [project page](https://systems-mechanobiology.github.io/DeTime/) |

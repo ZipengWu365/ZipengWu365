@@ -10,6 +10,7 @@ I am a PhD student at the University of Birmingham. I study how representations 
 
 | Looking for | Start with |
 |---|---|
+| Compact 5.2M pure-synthetic zero-shot time-series foundation model (`Zip-5M-v0.1`) | [ZipTime (Zip-5M-v0.1)](https://github.com/ZipengWu365/ZipTime) · [Project overview & benchmarks](https://zipengwu.me/ziptime/) |
 | Context preparation and explicit task memory for AI assistants | [TOMC Memory](https://github.com/ZipengWu365/TOMC) · [First-run guide](https://github.com/ZipengWu365/TOMC#first-run-tomc) · [Report your experience](https://github.com/ZipengWu365/TOMC/issues/11) |
 | Explainable time-series comparison | [EchoTime](https://github.com/ZipengWu365/EchoTime) |
 | Time-series decomposition software | [DeTime](https://github.com/systems-mechanobiology/DeTime) |
