@@ -1,16 +1,18 @@
 # Zipeng Wu
 
-**Temporal representations · Time-series research software · AI task memory**
+**Time series representation · Forecasting · Foundation models**
 
-I am a PhD student at the University of Birmingham. I study how representations of temporal structure support AI, with current interests in how representations of temporal structure support foundation models,  world models and agent memory.
+I am a PhD researcher in Applied Mathematics at the University of Birmingham. I study how machine learning models represent temporal structure, from separating trends and cycles to forecasting new series. I built [ZipTime](https://zipengwu.me/ziptime/), a 5.2M-parameter forecasting model pretrained entirely on synthetic time series, and lead development of [TimeInfra](https://timeinfra.tech/).
 
-[Academic homepage](https://zipengwu.me/) · [Research and publications](RESEARCH_PROFILE.md) · [CV](https://zipengwu.me/cv.html) · [Google Scholar](https://scholar.google.com/citations?user=CROGdXYAAAAJ&hl=en) · [LinkedIn](https://www.linkedin.com/in/zipeng-wu-a98944189/) · [Email](mailto:zxw365@student.bham.ac.uk)
+My [ICML 2026 paper](https://proceedings.mlr.press/v306/wu26bh.html) tests how well decomposition methods recover the components of a signal. I also co-authored work on retrieval for forecasting at KDD 2026 and AAAI 2027 (accepted). [Four UKRI/AIRR proposals](https://zipengwu.me/awards.html) I wrote secured 40,000 GPU-hours on Isambard-AI for our projects.
+
+[Academic homepage](https://zipengwu.me/) · [Research and publications](RESEARCH_PROFILE.md) · [Hugging Face](https://huggingface.co/Zipeng365) · [X](https://x.com/zipeng365) · [Google Scholar](https://scholar.google.com/citations?user=CROGdXYAAAAJ&hl=en) · [LinkedIn](https://www.linkedin.com/in/zipeng-wu-a98944189/) · [Email](mailto:zxw365@student.bham.ac.uk)
 
 ## Start here
 
 | Looking for | Start with |
 |---|---|
-| Compact 5.2M pure-synthetic zero-shot time-series foundation model (`Zip-5M-v0.1`) | [ZipTime (Zip-5M-v0.1)](https://github.com/ZipengWu365/ZipTime) · [Project overview & benchmarks](https://zipengwu.me/ziptime/) |
+| Compact 5.2M pure-synthetic zero-shot time-series foundation model (`Zip-5M-v0.1`) | [ZipTime (Zip-5M-v0.1)](https://github.com/ZipengWu365/ZipTime) · [Try the API](https://zipengwu.me/ziptime/access/) · [Forecasting results](https://zipengwu.me/ziptime/live/) |
 | Context preparation and explicit task memory for AI assistants | [TOMC Memory](https://github.com/ZipengWu365/TOMC) · [First-run guide](https://github.com/ZipengWu365/TOMC#first-run-tomc) · [Report your experience](https://github.com/ZipengWu365/TOMC/issues/11) |
 | Explainable time-series comparison | [EchoTime](https://github.com/ZipengWu365/EchoTime) |
 | Time-series decomposition software | [DeTime](https://github.com/systems-mechanobiology/DeTime) |
@@ -36,7 +38,7 @@ A synthetic example involving a cancelled decision, a completed task and unfinis
 
 ## Research map
 
-My work connects decomposition, similarity and retrieval, and prediction and regression through temporal representations. Current directions include symbolic representation, compression and temporal tokenization. TOMC Memory extends the representation and compression direction to conversational context and explicit task notes.
+My work connects decomposition, similarity and retrieval, and prediction and regression through temporal representations. I now work on time series foundation models, classification and clustering, including applications to EEG and wearable signals. TOMC Memory extends the representation and compression direction to conversational context and explicit task notes.
 
 [![Temporal representation research map: decomposition, similarity and retrieval, prediction and regression, and current directions including symbolic representation and task memory.](assets/temporal-representation-black-20261015-v5.png)](assets/temporal-representation-black-20261015-v5.png)
 
