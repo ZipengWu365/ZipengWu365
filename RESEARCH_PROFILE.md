@@ -2,8 +2,7 @@
 
 <p>
   <a href="mailto:zxw365@student.bham.ac.uk"><img alt="Email" src="https://img.shields.io/badge/email-zxw365%40student.bham.ac.uk-0A66C2?style=flat-square"></a>
-  <a href="https://zipengwu365.github.io/"><img alt="Website" src="https://img.shields.io/badge/Website-zipengwu365.github.io-C98A00?style=flat-square"></a>
-  <a href="https://zipengwu365.github.io/cv.html"><img alt="CV" src="https://img.shields.io/badge/CV-temporal%20representation-17324D?style=flat-square"></a>
+  <a href="https://zipengwu.me/"><img alt="Website" src="https://img.shields.io/badge/Website-zipengwu.me-C98A00?style=flat-square"></a>
   <a href="https://scholar.google.com/citations?user=CROGdXYAAAAJ&hl=en"><img alt="Google Scholar" src="https://img.shields.io/badge/Google%20Scholar-Zipeng%20Wu-4285F4?style=flat-square&logo=googlescholar&logoColor=white"></a>
   <a href="https://www.linkedin.com/in/zipeng-wu-a98944189/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Zipeng%20Wu-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
   <a href="https://research.birmingham.ac.uk/en/persons/zipeng-wu"><img alt="University of Birmingham profile" src="https://img.shields.io/badge/UoB-research%20profile-A1211B?style=flat-square"></a>
@@ -11,14 +10,14 @@
 
 I am a PhD researcher in Applied Mathematics at the University of Birmingham. My research focuses on temporal representation theory and methods, with applications to non-stationary time-series learning, foundation models, and world models.
 
-I study how representations of temporal structure support comparison, retrieval, forecasting, and classification. My current scope includes time series, action histories, VLA trajectories, model rollouts, and temporal memory.
+I study how representations of temporal structure support comparison, retrieval, forecasting and classification. I built [ZipTime](https://zipengwu.me/ziptime/) and lead development of [TimeInfra](https://timeinfra.tech/), a site for comparing time series tools, datasets, models and benchmarks.
 
 ## Research focus
 
 - **Decomposition:** temporal component recovery, mechanism-driven evaluation, and signal feature extraction.
 - **Similarity and retrieval:** structural comparison and stationarity-aware retrieval for forecasting.
 - **Prediction and regression:** output dependencies, online learning, hierarchical forecasting, and interpretable grouped regression.
-- **Current directions:** time-series classification, symbolic representation and compression, and temporal tokenization for foundation and world models. [TOMC Memory](https://github.com/ZipengWu365/TOMC) extends the representation and compression direction to conversational context and task memory.
+- **Current directions:** time series foundation models, classification and clustering, including work on EEG and wearable signals.
 
 ## Research map
 
@@ -30,23 +29,25 @@ My research centres on **temporal representation**. Three columns group work on 
 - **Similarity and retrieval:** SARAF (KDD 2026) uses stationarity-aware historical retrieval for forecasting. EchoTime provides explainable structural comparison.
 - **Prediction and regression:** dynamic regressor chains for taxi demand (IJCNN 2020), online kNN regressor chains (ICONIP 2023), and adaptive COVID-19 prediction (Heliyon 2023) address output dependencies and online learning. Hierarchical load forecasting (ICONIP 2022) and iTARGET (BIBM 2024) develop interpretable prediction. iTARGET estimates age from methylation profiles.
 
-Current work includes time-series classification, symbolic encoding and compression, and temporal tokenization for foundation and world models. The map also labels **Semantics-Enhanced Retrieval-Augmented Time Series Forecasting** as **accepted ICML 2026 workshop work** within Similarity and Retrieval.
+The diagram shows an earlier stage of this work. [My current research](https://zipengwu.me/research.html) includes general forecasting models and physiological signals.
 
 **[TOMC Memory](https://github.com/ZipengWu365/TOMC)** belongs to the **Symbolic Representation & Compression** direction. It prepares compact context for AI assistants by computing task-oriented records and combining them with selected source text. Its software also saves and recalls explicit task notes for reuse across assistants. TOMC Memory is research software; the GitHub repository provides the source code, plugin downloads and installation guides.
 
-PAA, SAX, and SAA-SAX are representative literature methods for the symbolic/compression direction. [Paper summaries and connections](https://zipengwu365.github.io/research.html#research-map) explain how the individual works fit the programme.
+PAA, SAX, and SAA-SAX are representative literature methods for the symbolic/compression direction. [Paper summaries and connections](https://zipengwu.me/research.html) explain how the individual works fit the programme.
 
-[Related work](https://zipengwu365.github.io/research.html#research-map) · [Editable PowerPoint](assets/temporal-representation-black-20261015-v5.pptx)
+[Related work](https://zipengwu.me/research.html) · [Editable PowerPoint](assets/temporal-representation-black-20261015-v5.pptx)
 
 ## Recent highlights
 
-- **UKRI/AIRR compute resources (2026):** two Gateway Project allocations on Isambard-AI: **Time Series Language and Foundation Model** and **Language-Action Time-Series Tokenization for Efficient VLA Policies**. Each project provides 10,000 GPUHR with nominal compute-resource value GBP 45,000; together they total 20,000 GPUHR with nominal compute-resource value GBP 90,000. Compute resources only, not direct cash funding.
+- **[UKRI/AIRR compute allocations](https://zipengwu.me/awards.html)** (2026). I wrote four successful proposals for a total of **40,000 GH200 GPU-hours** on Isambard-AI.
 - **University of Birmingham College PhD Scholarship:** full scholarship support for Applied Mathematics PhD study from Jan 2024 to Jul 2027, covering tuition fees and stipend/living costs.
 - **ICML 2026:** first-author main-conference paper, **Time-Series Decomposition as a Standalone Task: A Mechanism-Driven Diagnostic Benchmark**.
 - **KDD 2026:** co-author on **Stationarity-Aware Retrieval-Augmented Time Series Forecasting**.
 
 ## Selected publications
 
+- **AAAI 2027 (accepted)** · **TimeEcho: A Training-Free Retrieval Framework for Time Series Forecasting.** Co-author.
+- **[WISP](https://huggingface.co/Zipeng365/WISP) (2026 preprint)** · Composable Representations for Wrist-Worn Activity Recognition. First author. [WristHARBench](https://huggingface.co/datasets/Zipeng365/WristHARBench)
 - **ICML 2026 | CORE/ICORE A&#42;**: **Time-Series Decomposition as a Standalone Task: A Mechanism-Driven Diagnostic Benchmark.** First author.
 - **KDD 2026 | CORE/ICORE A&#42;**: **Stationarity-Aware Retrieval-Augmented Time Series Forecasting.** Co-author.
 - **MIIR 2025 | Technical report**: **Non-contact ultrasound testing of batteries.** Co-author. [Institutional record](https://research.birmingham.ac.uk/en/publications/non-contact-ultrasound-testing-of-batteries/).
@@ -60,7 +61,7 @@ PAA, SAX, and SAA-SAX are representative literature methods for the symbolic/com
 
 | Project | Research role | Output |
 |---|---|---|
-| [ZipTime (Zip-5M-v0.1)](https://github.com/ZipengWu365/ZipTime) | Compact 5.2M-parameter zero-shot probabilistic time series foundation model with 100% pure-synthetic pretraining (zero real training data). | Live benchmark verification across Chronos II, GIFT-Eval, fev-bench, CREF, TS-Arena, EPF, and Energy-Arena; [project page](https://zipengwu.me/ziptime/) |
+| [ZipTime (Zip-5M-v0.1)](https://github.com/ZipengWu365/ZipTime) | Compact 5.2M-parameter zero-shot probabilistic time series foundation model with 100% pure-synthetic pretraining (zero real training data). | Live benchmark verification across Chronos II, GIFT-Eval, fev-bench, CREF, TS-Arena, EPF, and Energy-Arena. [API](https://zipengwu.me/ziptime/access/) · [Results](https://zipengwu.me/ziptime/live/) |
 | [TOMC Memory](https://github.com/ZipengWu365/TOMC) | Symbolic representation and context compression for conversational histories, with explicit task memory for AI assistants. | CPU context preparation via Python API and MCP; plugin downloads and installation guides in the official repository. |
 | [TSDecompose-Benchmark](https://github.com/ZipengWu365/TSDecompose-Benchmark) | Standalone time-series decomposition evaluated as component recovery; ICML 2026 paper-core results and separately labelled extension tracks. | Benchmark source and paper tables; [dataset](https://huggingface.co/datasets/Zipeng365/TSDecompose-Benchmark) / [interactive leaderboard](https://huggingface.co/spaces/Zipeng365/TSDecompose-Benchmark-Leaderboard) |
 | [DeTime](https://github.com/systems-mechanobiology/DeTime) | Time-series decomposition as representation extraction for trend, oscillatory/periodic structure, residuals, and method-specific components. | Python/CLI library; [project page](https://systems-mechanobiology.github.io/DeTime/) |
@@ -72,4 +73,4 @@ PAA, SAX, and SAA-SAX are representative literature methods for the symbolic/com
 
 **[Open the interactive atlas](https://zipengwu365.github.io/neurips-institution-atlas/)** · **[UK edition](https://zipengwu365.github.io/neurips-institution-atlas/?view=united-kingdom)**
 
-Full publication list and CV: [academic homepage](https://zipengwu365.github.io/) / [publications](https://zipengwu365.github.io/publications.html) / [CV](https://zipengwu365.github.io/cv.html).
+[Academic homepage](https://zipengwu.me/) · [Full publication list](https://zipengwu.me/publications.html) · [Research software](https://zipengwu.me/software.html)
