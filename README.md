@@ -2,7 +2,7 @@
 
 **Time series representation · Forecasting · Foundation models**
 
-I am a PhD researcher at the University of Birmingham studying how machine learning models represent temporal structure, from separating trends and cycles to forecasting new series. I built [ZipTime](https://zipengwu.me/ziptime/) (`Zip-5M-v0.1`), a 5.2M-parameter forecasting model pretrained entirely on synthetic time series that ranks Official #2 overall and sits on the official Size-vs-Score Pareto frontier on live [TS-Arena](https://ts-arena.live/) (29 Dec 2026), and lead development of [TimeInfra](https://timeinfra.tech/). I am open to 2027 research internships and mid-2027 full-time Research / Applied Scientist roles (UK/EU/remote).
+I am a PhD researcher at the University of Birmingham studying how machine learning models represent temporal structure, from separating trends and cycles to forecasting new series. I built [ZipTime](https://zipengwu.me/ziptime/) (`Zip-5M-v0.1`), a 5.2M-parameter forecasting model pretrained entirely on synthetic time series that holds #1 & #2 on 30-day MASE (0.543 / 0.615) and SQL (0.438 / 0.500) across all eligible models, Official #2 & #3 overall, and the official Size-vs-Score Pareto front on live [TS-Arena](https://ts-arena.live/) (1 Jan 2027), and lead development of [TimeInfra](https://timeinfra.tech/). I am open to 2027 research internships and mid-2027 full-time Research / Applied Scientist roles (UK/EU/remote).
 
 My [ICML 2026 paper](https://proceedings.mlr.press/v306/wu26bh.html) tests how well decomposition methods recover the components of a signal. I also co-authored work on retrieval for forecasting at KDD 2026 and AAAI 2027 (accepted). [Four UKRI/AIRR proposals](https://zipengwu.me/awards.html) I wrote secured 40,000 GPU-hours on Isambard-AI for our projects.
 
@@ -12,7 +12,7 @@ My [ICML 2026 paper](https://proceedings.mlr.press/v306/wu26bh.html) tests how w
 
 | Looking for | Start with |
 |---|---|
-| Compact 5.2M pure-synthetic TSFM (`Zip-5M-v0.1`, Official #2 & Pareto front on TS-Arena) | [ZipTime (Zip-5M-v0.1)](https://github.com/ZipengWu365/ZipTime) · [Try the API](https://zipengwu.me/ziptime/access/) · [Forecasting results](https://zipengwu.me/ziptime/live/) |
+| Compact 5.2M pure-synthetic TSFM (`Zip-5M-v0.1`, #1 30d MASE/SQL, Official #2 & Pareto front on TS-Arena) | [ZipTime (Zip-5M-v0.1)](https://github.com/ZipengWu365/ZipTime) · [Try the API](https://zipengwu.me/ziptime/access/) · [Forecasting results](https://zipengwu.me/ziptime/live/) |
 | Context preparation and explicit task memory for AI assistants | [TOMC Memory](https://github.com/ZipengWu365/TOMC) · [First-run guide](https://github.com/ZipengWu365/TOMC#first-run-tomc) · [Report your experience](https://github.com/ZipengWu365/TOMC/issues/11) |
 | Explainable time-series comparison | [EchoTime](https://github.com/ZipengWu365/EchoTime) |
 | Time-series decomposition software | [DeTime](https://github.com/systems-mechanobiology/DeTime) |
